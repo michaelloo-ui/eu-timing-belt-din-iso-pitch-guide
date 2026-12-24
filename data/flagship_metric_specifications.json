@@ -1,0 +1,182 @@
+[
+  {
+    "sku_code": "SB-HTD-1200-8M30",
+    "series": "S01",
+    "name_en": "HTD 1200-8M-30 Chloroprene Timing Belt (150 Teeth · 30 mm Width · Fiberglass Cord)",
+    "dimensions_mm": "1200-8M-30 · Lp 1200 mm · 150 Teeth · W 30 mm",
+    "material_or_grade": "Chloroprene (CR) body · Helical fiberglass tension cord · Wear-resistant nylon tooth facing",
+    "key_specification": "ISO 13050 curvilinear 8M profile (ht 3.38 mm, hs 6.0 mm) · 75 ± 5 Shore A · −30 °C to +85 °C",
+    "compat_reference": "Standard ISO 13050 HTD 8M toothed pulleys (30 mm nominal belt width)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/htd-1200-8m-30-chloroprene-timing-belt/"
+  },
+  {
+    "sku_code": "SB-HTD-1600-8M30",
+    "series": "S01",
+    "name_en": "HTD 1600-8M-30 Chloroprene Timing Belt (200 Teeth · 30 mm Width · Fiberglass Cord)",
+    "dimensions_mm": "1600-8M-30 · Lp 1600 mm · 200 Teeth · W 30 mm",
+    "material_or_grade": "Chloroprene (CR) body · Helical fiberglass tension cord · Nylon tooth fabric facing",
+    "key_specification": "ISO 13050 HTD 8M (ht 3.38 mm, hs 6.0 mm) · 75 ± 5 Shore A · −30 °C to +85 °C",
+    "compat_reference": "Standard ISO 13050 HTD 8M pulleys (30 mm nominal width)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/htd-1600-8m-30-chloroprene-timing-belt/"
+  },
+  {
+    "sku_code": "SB-HTD-1800-8M50",
+    "series": "S01",
+    "name_en": "HTD 1800-8M-50 Heavy-Duty Timing Belt (225 Teeth · 50 mm Width · Fiberglass Cord)",
+    "dimensions_mm": "1800-8M-50 · Lp 1800 mm · 225 Teeth · W 50 mm",
+    "material_or_grade": "Heavy-duty Chloroprene (CR) · High-density fiberglass cord · Wear-resistant nylon tooth facing",
+    "key_specification": "ISO 13050 HTD 8M (ht 3.38 mm, hs 6.0 mm) · 50 mm wide torque band · −30 °C to +85 °C",
+    "compat_reference": "Standard ISO 13050 HTD 8M pulleys (50 mm belt width, flange clearance verified)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/htd-1800-8m-50-chloroprene-timing-belt/"
+  },
+  {
+    "sku_code": "SB-HTD-500-5M15",
+    "series": "S02",
+    "name_en": "HTD 500-5M-15 Precision Chloroprene Timing Belt (100 Teeth · 15 mm Width)",
+    "dimensions_mm": "500-5M-15 · Lp 500 mm · 100 Teeth · W 15 mm",
+    "material_or_grade": "Chloroprene (CR) · Precision fiberglass tension cord · Low-friction nylon tooth cloth",
+    "key_specification": "ISO 13050 HTD 5M (ht 2.06 mm, hs 3.8 mm) · 75 ± 5 Shore A · −30 °C to +85 °C",
+    "compat_reference": "Standard ISO 13050 HTD 5M pulleys (15 mm belt width)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/htd-500-5m-15-precision-timing-belt/"
+  },
+  {
+    "sku_code": "SB-HTD-800-5M25",
+    "series": "S02",
+    "name_en": "HTD 800-5M-25 Chloroprene Timing Belt (160 Teeth · 25 mm Width · Fiberglass Cord)",
+    "dimensions_mm": "800-5M-25 · Lp 800 mm · 160 Teeth · W 25 mm",
+    "material_or_grade": "Chloroprene (CR) · Fiberglass tensile cord · Wear-resistant nylon tooth facing",
+    "key_specification": "ISO 13050 HTD 5M (ht 2.06 mm, hs 3.8 mm) · 25 mm wide · −30 °C to +85 °C",
+    "compat_reference": "Standard ISO 13050 HTD 5M pulleys (25 mm belt width)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/htd-800-5m-25-precision-timing-belt/"
+  },
+  {
+    "sku_code": "SB-HTD-1000-5M25",
+    "series": "S02",
+    "name_en": "HTD 1000-5M-25 Chloroprene Timing Belt (200 Teeth · 25 mm Width · Fiberglass Cord)",
+    "dimensions_mm": "1000-5M-25 · Lp 1000 mm · 200 Teeth · W 25 mm",
+    "material_or_grade": "Chloroprene (CR) · Fiberglass tension cord · Nylon tooth fabric facing",
+    "key_specification": "ISO 13050 HTD 5M (ht 2.06 mm, hs 3.8 mm) · 200 teeth · −30 °C to +85 °C",
+    "compat_reference": "Standard ISO 13050 HTD 5M pulleys (25 mm belt width)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/htd-1000-5m-25-precision-timing-belt/"
+  },
+  {
+    "sku_code": "SB-PU-AT10-25R",
+    "series": "S03",
+    "name_en": "PU AT10 25 mm × 50 m Open-Ended Timing Belt Roll (Galvanized Steel Cord · 92 ShA)",
+    "dimensions_mm": "AT10 · W 25 mm × 50 m Open Roll · Steel Cord",
+    "material_or_grade": "Thermoplastic Polyurethane (PU 92 Shore A, white) · Parallel galvanized steel tension cords",
+    "key_specification": "AT10 profile (P 10.0 mm, ht 2.5 mm, hs 4.5 mm) · High stiffness · −10 °C to +80 °C (PAZ tooth fabric optional)",
+    "compat_reference": "Dedicated AT10 metric pulleys (10.0 mm pitch, wide tooth groove — NOT interchangeable with T10!)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/pu-at10-25mm-50m-steel-cord-belt-roll/"
+  },
+  {
+    "sku_code": "SB-PU-AT10-32R",
+    "series": "S03",
+    "name_en": "PU AT10 32 mm × 50 m Open-Ended Timing Belt Roll (Galvanized Steel Cord · 92 ShA)",
+    "dimensions_mm": "AT10 · W 32 mm × 50 m Open Roll · Steel Cord",
+    "material_or_grade": "Thermoplastic Polyurethane (PU 92 Shore A) · Galvanized steel tension cords",
+    "key_specification": "AT10 profile (P 10.0 mm, ht 2.5 mm, hs 4.5 mm) · 32 mm EU standard width · −10 °C to +80 °C",
+    "compat_reference": "Dedicated AT10 metric pulleys (32 mm nominal width)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/pu-at10-32mm-50m-steel-cord-belt-roll/"
+  },
+  {
+    "sku_code": "SB-PU-AT10-50R",
+    "series": "S03",
+    "name_en": "PU AT10 50 mm × 50 m Heavy-Duty Open Belt Roll (Galvanized Steel Cord · 92 ShA)",
+    "dimensions_mm": "AT10 · W 50 mm × 50 m Open Roll · Steel Cord",
+    "material_or_grade": "Heavy-duty Thermoplastic PU (92 Shore A) · Dense galvanized steel tension cords",
+    "key_specification": "AT10 profile (P 10.0 mm, ht 2.5 mm, hs 4.5 mm) · 50 mm high-load width · −10 °C to +80 °C",
+    "compat_reference": "Dedicated AT10 metric pulleys (50 mm belt width, flange clearance verified)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/pu-at10-50mm-50m-steel-cord-belt-roll/"
+  },
+  {
+    "sku_code": "SB-PU-T10-25R",
+    "series": "S03",
+    "name_en": "PU T10 25 mm × 50 m Steel-Cord Timing Belt Roll (DIN 7721 · 92 Shore A)",
+    "dimensions_mm": "T10 · W 25 mm × 50 m Open Roll · Steel Cord",
+    "material_or_grade": "Thermoplastic Polyurethane (PU 92 Shore A) · Galvanized steel tension cords (optional PAZ tooth / PAR back polyamide fabric)",
+    "key_specification": "DIN 7721 T10 trapezoidal (P 10.0 mm, ht 2.5 mm, hs 4.5 mm, 40° flank) · −10 °C to +80 °C",
+    "compat_reference": "Standard DIN 7721 T10 metric pulleys (25 mm belt width)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/pu-t10-25mm-50m-steel-cord-belt-roll/"
+  },
+  {
+    "sku_code": "SB-VSB-3210-1000",
+    "series": "S04",
+    "name_en": "32 × 10 × 1000 mm Raw-Edge Cogged EPDM Variable-Speed Belt (ISO 1604)",
+    "dimensions_mm": "32 × 10 × 1000 mm · Raw-Edge Cogged EPDM",
+    "material_or_grade": "Heat-resistant EPDM compound · Fiber-loaded transverse-stiff base · High-modulus polyester tension cord",
+    "key_specification": "Top width 32 mm × height 10 mm × length 1000 mm (specify Li / Ld / La per old belt!) · Raw-edge molded cogs · −40 °C to +120 °C",
+    "compat_reference": "Standard ISO 1604 / DIN 7719 industrial variable-speed pulleys (32 mm nominal top width)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/epdm-32x10x1000-variable-speed-belt/"
+  },
+  {
+    "sku_code": "SB-VSB-4213-1250",
+    "series": "S04",
+    "name_en": "42 × 13 × 1250 mm Heavy-Duty Cogged EPDM Variable-Speed Belt (ISO 1604)",
+    "dimensions_mm": "42 × 13 × 1250 mm · Raw-Edge Cogged EPDM",
+    "material_or_grade": "Heavy-duty Heat-Resistant EPDM · Transverse fiber-reinforced core · High-tensile polyester cord",
+    "key_specification": "Top width 42 mm × height 13 mm × length 1250 mm (confirm Li / Ld / La!) · Molded bottom cogs · −40 °C to +120 °C",
+    "compat_reference": "Standard ISO 1604 / DIN 7719 wide variable-speed sheaves (42 mm nominal top width)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/epdm-42x13x1250-variable-speed-belt/"
+  },
+  {
+    "sku_code": "SB-DHT-1600-D8M30",
+    "series": "S05",
+    "name_en": "1600-D8M-30 Double-Sided HTD Chloroprene Timing Belt (200 Teeth · 30 mm)",
+    "dimensions_mm": "1600-D8M-30 · Lp 1600 mm · 200T Dual-Face · W 30 mm",
+    "material_or_grade": "Chloroprene (CR) dual-face · Centrally positioned fiberglass cord · Dual-side nylon tooth facing",
+    "key_specification": "Opposed symmetrical D-HTD 8M (P 8.0 mm, hs 8.2 mm, 200 teeth/side) · −30 °C to +85 °C",
+    "compat_reference": "Standard ISO 13050 HTD 8M toothed pulleys on both inner and outer drive faces",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/d-htd-1600-d8m-30-double-sided-belt/"
+  },
+  {
+    "sku_code": "SB-STD-1200-S8M30",
+    "series": "S06",
+    "name_en": "1200-S8M-30 Low-Noise STD Parabolic Timing Belt (150 Teeth · 30 mm Width)",
+    "dimensions_mm": "1200-S8M-30 · Lp 1200 mm · 150 Teeth · W 30 mm",
+    "material_or_grade": "Chloroprene (CR) · Fiberglass tension cord · Low-friction nylon tooth facing",
+    "key_specification": "STD S8M flat-top parabolic profile (P 8.0 mm, ht 3.05 mm, hs 5.3 mm) · Reduced meshing noise · −30 °C to +85 °C",
+    "compat_reference": "Standard STD S8M metric pulleys (8.0 mm parabolic pitch, 30 mm nominal width)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/std-1200-s8m-30-low-noise-timing-belt/"
+  },
+  {
+    "sku_code": "SB-IMP-300H-100",
+    "series": "S07",
+    "name_en": "300H100 Classical Imperial Trapezoidal Timing Belt (12.7 mm Pitch · 60 Teeth · 25.4 mm)",
+    "dimensions_mm": "300H100 · Lp 762.0 mm · 60 Teeth · W 25.4 mm (1\")",
+    "material_or_grade": "Chloroprene (CR) · Fiberglass tension cord · Nylon-faced classical trapezoidal teeth",
+    "key_specification": "ISO 5296 H profile (P 12.70 mm / 0.5\", ht 2.29 mm, hs 4.30 mm, 40° flank) · 60 teeth · 25.4 mm width",
+    "compat_reference": "Standard ISO 5296 / RMA IP-20 Type H imperial pulleys (1.00\" / 25.4 mm width)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/imperial-300h-100-trapezoidal-timing-belt/"
+  },
+  {
+    "sku_code": "SB-IMP-367L-075",
+    "series": "S07",
+    "name_en": "367L075 Classical Imperial Trapezoidal Timing Belt (9.525 mm Pitch · 98 Teeth · 19.05 mm)",
+    "dimensions_mm": "367L075 · Lp 933.45 mm · 98 Teeth · W 19.05 mm (3/4\")",
+    "material_or_grade": "Chloroprene (CR) · Fiberglass tension cord · Nylon tooth fabric facing",
+    "key_specification": "ISO 5296 L profile (P 9.525 mm / 3/8\", ht 1.91 mm, hs 3.60 mm, 40° flank) · 98 teeth · 19.05 mm width",
+    "compat_reference": "Standard ISO 5296 / RMA IP-20 Type L imperial pulleys (0.75\" / 19.05 mm width)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/imperial-367l-075-trapezoidal-timing-belt/"
+  },
+  {
+    "sku_code": "SB-CNV-AT10-NR40",
+    "series": "S08",
+    "name_en": "AT10 Red 40 ShA Natural Rubber High-Grip Coated PU Conveyor Belt (32/50 mm · Steel Cord)",
+    "dimensions_mm": "AT10 + 4 mm Red 40 ShA Natural Rubber · W 32/50 mm · Total 8.5 mm",
+    "material_or_grade": "PU 92 Shore A AT10 steel-cord base · Permanently vulcanized 4.0 mm Red 40 ShA Natural Rubber high-grip top cover",
+    "key_specification": "Total thickness 8.5 mm (4.5 mm AT10 base + 4.0 mm Red 40 ShA Natural Rubber) · High dry-friction grip · Custom length welded or open",
+    "compat_reference": "Dedicated Metric AT10 pulleys (specify min. pulley diameter ≥ 80 mm and center distance when requesting quote)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/pu-at10-red-40sha-natural-rubber-coated-belt/"
+  },
+  {
+    "sku_code": "SB-CNV-T10-CLT",
+    "series": "S08",
+    "name_en": "T10 Welded-Cleat PU Steel-Cord Indexing Belt (Custom Flight Pitch · 25/32 mm)",
+    "dimensions_mm": "T10 + Welded PU Cleats · W 25/32 mm · Custom Pitch",
+    "material_or_grade": "DIN 7721 T10 PU 92 Shore A steel-cord belt · Thermally welded 92 ShA PU rectangular or angled carrier cleats",
+    "key_specification": "Cleat placement tolerance ±0.5 mm (positioned strictly over belt tooth centerline!) · Custom cleat height 10–40 mm",
+    "compat_reference": "Standard DIN 7721 T10 pulleys (or specify AT10 base for higher positioning stiffness)",
+    "datasheet_page_url": "https://syncbelts.eu/en/part/pu-t10-welded-cleat-indexing-belt/"
+  }
+]
